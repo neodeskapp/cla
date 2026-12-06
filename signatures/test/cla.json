@@ -1,3 +1,12 @@
 {
-   "signedContributors": []
+  "signedContributors": [
+    {
+      "name": "rathlinus",
+      "id": 139418639,
+      "comment_id": 7457460516,
+      "created_at": "2026-12-06T12:33:21Z",
+      "repoId": 1485321663,
+      "pullRequestNo": 1
+    }
+  ]
 }
