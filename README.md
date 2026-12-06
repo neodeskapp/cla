@@ -44,3 +44,4 @@ contribution. [CLA.md](CLA.md) has the details.
 ## Questions
 
 Write to [support@neode.sk](mailto:support@neode.sk).
+
