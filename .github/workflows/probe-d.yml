@@ -1,0 +1,11 @@
+name: probe-d
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
+        env:
+          PERSONAL_ACCESS_TOKEN: ${{ secrets.CLA_SIGNATURES_TOKEN }}
