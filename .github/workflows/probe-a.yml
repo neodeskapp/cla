@@ -1,9 +1,0 @@
-name: probe-a
-on:
-  workflow_dispatch:
-  pull_request:
-jobs:
-  p:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo ok
